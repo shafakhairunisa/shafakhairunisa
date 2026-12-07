@@ -1,16 +1,30 @@
-## Hi there 👋
+<h3 align="center">Software QA Engineer | Quality through curiosity and attention to detail.</h3>
 
-<!--
-**shafakhairunisa/shafakhairunisa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👩🏻‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi! I'm Shafa, an Information Technology graduate majoring in Software Engineering from Universiti Utara Malaysia, based in Indonesia 🇮🇩
+
+Passionate about software quality assurance, manual testing, and delivering reliable, user-friendly applications.
+
+Currently building my QA portfolio and continuously developing my skills as a Software QA Engineer.
+
+## 🛠️ Skills & Tools
+
+**Testing:** Manual Testing, Functional Testing, Regression Testing, Feature Testing, UAT, Exploratory Testing
+
+**QA Practices:** Test Case Design & Execution, Bug Reporting, Defect Tracking, SDLC, STLC, Agile
+
+**Tools:** GitHub Issues & Projects, Firebase App Distribution, Figma, Google Sheets
+
+**Technical Knowledge:** Basic SQL
+
+## 📜 Certifications
+
+- [TestMu AI Software Testing Professional Certificate](https://www.linkedin.com/learning/certificates/894738b963080ccc74da261df1ecd197958ead8c0cab16ffd32bc9b8b9f1022e) | LinkedIn Learning
+- [Atlassian Agile Project Management Professional Certificate](https://www.linkedin.com/learning/certificates/5667a0ca267586a42006b966cd1c0f8a8e9e852f9189f388e2935591d6296747) | LinkedIn Learning
+
+## 🔗 Connect with Me
+
+[LinkedIn](https://linkedin.com/in/shafa-khairunisa-salsabila) | [Email](mailto:shafakhsalsabila@gmail.com)
