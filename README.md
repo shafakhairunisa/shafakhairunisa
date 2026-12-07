@@ -10,6 +10,12 @@ Passionate about software quality assurance, manual testing, and delivering reli
 
 Currently building my QA portfolio and continuously developing my skills as a Software QA Engineer.
 
+## 📂 Portfolio Projects
+
+### [Pandai Education — QA Internship](https://github.com/shafakhairunisa/pandai-qa-internship)
+
+Professional case study highlighting manual testing experience, defect management, QA practices, and cross-functional collaboration.
+
 ## 🛠️ Skills & Tools
 
 **Testing:** Manual Testing, Functional Testing, Regression Testing, Feature Testing, UAT, Exploratory Testing
