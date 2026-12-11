@@ -1,3 +1,4 @@
+
 <h3 align="center">Software QA Engineer | Quality through curiosity and attention to detail.</h3>
 
 ---
@@ -11,6 +12,14 @@ Passionate about software quality assurance, manual testing, and delivering reli
 Currently building my QA portfolio and continuously developing my skills as a Software QA Engineer.
 
 ## 📂 Portfolio Projects
+
+### [OrangeHRM — Manual Testing Project](https://github.com/shafakhairunisa/orangehrm-manual-testing)
+
+An independent manual testing project covering Authentication, PIM, Admin, and Leave Management modules.
+
+- Designed 32 test scenarios and 45 test cases.
+- Applied positive, negative, and edge-case testing techniques in test design.
+- Documenting test execution results, defect findings, and testing evidence.
 
 ### [Pandai Education — QA Internship](https://github.com/shafakhairunisa/pandai-qa-internship)
 
